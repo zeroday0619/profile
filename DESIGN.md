@@ -9,6 +9,8 @@ The implementation combines semantic CSS custom properties with Fluent UI React 
 Official references:
 
 - [Fluent 2](https://fluent2.microsoft.design/): design system overview.
+- [Material](https://fluent2.microsoft.design/material): Acrylic tint and blur for navigation overlays and dialogs.
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/): platform accessibility and legibility.
 - [Color](https://fluent2.microsoft.design/color): neutral, brand, and semantic color roles.
 - [Typography](https://fluent2.microsoft.design/typography): platform font stacks, hierarchy, and text contrast.
 - [Layout](https://fluent2.microsoft.design/layout): four-pixel spacing, responsive composition, and mobile touch targets.
@@ -17,7 +19,9 @@ Official references:
 
 ## Visual direction
 
-Use a quiet application-like frame with a compact navigation bar and an open profile introduction. Place the portrait beside the introduction on wide screens and below it on narrow screens. Group experience, activities, capabilities, projects, and personal profiles into distinct sections. Cards use consistent internal spacing and subtle borders rather than decorative corner markers. The contact section uses a tinted brand surface. The footer shares the neutral surface system.
+Use Acrylic for the navigation frame, profile introduction, portrait caption, and QR dialog. Fine monochrome grain sits over the blurred tint. A thin border defines the edge of each flat surface. These surfaces use opaque backgrounds when the browser cannot blur the backdrop, when the user requests reduced transparency, or in forced colors. Cards, fact panels, and enabled buttons use a lighter blur with a denser tint for text contrast. Pressed controls change tone and primary actions retain their blue fill. QR images keep an opaque white backing. The portrait supplies a softly blurred backdrop behind the introduction. Its caption sits below the square photograph. Below the introduction, a continuous blue and violet canvas shows through cards and their more lightly tinted buttons.
+
+Use a quiet application-like frame with a compact navigation bar and an open profile introduction. On wide screens, give the introduction more space and center a smaller, natural-height portrait beside it. On narrow screens, place the portrait inside the introduction panel beside the heading or role label. Group experience, activities, capabilities, projects, and personal profiles into distinct sections. Cards use consistent internal spacing and subtle borders rather than decorative corner markers. The contact section uses a tinted brand surface. The footer shares the neutral surface system.
 
 Nintendo Switch, Pokémon Champions, and the hidden page share the same navigation, typography, controls, card geometry, and themes. Pokémon artwork may retain a dark overlay to keep text legible independently of the selected theme.
 
@@ -30,9 +34,9 @@ The following palette is the site's chosen Fluent-inspired mapping. CSS is the s
 | Brand action | `#0f6cbd` | `#0f6cbd` | Primary actions and selected navigation |
 | Primary text | `#242424` | `#f5f5f5` | Headings and body text |
 | Secondary text | `#616161` | `#bdbdbd` | Descriptions and metadata |
-| Page canvas | `#fafafa` | `#141414` | Document background |
+| Page canvas | `#f7f9fc` | `#11161d` | Document background |
 | Card surface | `#ffffff` | `#1f1f1f` | Content surfaces |
-| Subtle surface | `#f0f0f0` | `#191919` | Secondary groups |
+| Subtle surface | `#edf1f6` | `#192029` | Secondary groups |
 | Border | `#e0e0e0` | `#383838` | Card and control boundaries |
 
 Use separate tokens for action backgrounds, action foregrounds, inline links, muted text, and brand-tinted surfaces. Do not reuse a light-theme color on a dark surface without checking contrast. Primary buttons need a contrasting foreground in both themes. Disabled actions remain visibly disabled and use native `disabled` semantics.
@@ -52,7 +56,7 @@ Use Segoe UI with the bundled Pretendard font for Korean coverage and native sys
 
 Use the four-pixel spacing rhythm with 8, 12, 16, 24, 32, 48, and 64 px intervals. Controls use 4 px corners. Cards use 8 px corners. Large portrait surfaces may use 12 px corners. Avatar marks may be circular. These sizes are site decisions.
 
-Use low elevation for resting cards and stronger elevation for interactive hover states and dialogs. Do not make static cards look clickable. Keep solid surface fallbacks when backdrop filtering is unavailable. Avoid ornamental animation and large atmospheric effects.
+Use flat cards with color and border changes on hover. Reserve a soft shadow for dialogs. Do not make static cards look clickable. Keep solid surface fallbacks when backdrop filtering is unavailable. Avoid ornamental animation and large atmospheric effects.
 
 ## Responsive behavior
 

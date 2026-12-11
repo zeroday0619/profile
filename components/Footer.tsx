@@ -7,7 +7,7 @@ const SOCIAL_LINKS = [
   { href: "https://twitter.com/@dev_zeroday0619", logo: "twitter", label: "Twitter" },
   { href: "https://social.silicon.moe/@zeroday0619", logo: "mastodon", label: "Mastodon" },
   { href: "https://www.linkedin.com/in/euiseo-cha", logo: "linkedin", label: "LinkedIn" },
-  { href: "mailto:euiseo.cha@gmail.com", logo: "mail", label: "Email" },
+  { href: "mailto:escha@zeroday0619.dev", logo: "mail", label: "Email" },
 ] as const;
 
 const Footer = () => {

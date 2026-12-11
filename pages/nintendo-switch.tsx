@@ -107,7 +107,7 @@ export default function NintendoSwitchPage() {
                 href={NINTENDO_FRIEND_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="button"
+                className="button button-primary"
               >
                 <NintendoSwitchIcon width="16" height="16" />
                 {t("모바일에서 친구 추가", "Add friend on mobile")} <span aria-hidden="true">↗</span>

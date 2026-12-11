@@ -37,7 +37,7 @@ const INTRO_PARAGRAPHS = {
 const CONTACT_LINKS = [
   { href: "https://github.com/zeroday0619", logo: "github", label: "GitHub" },
   { href: "https://linkedin.com/in/euiseo-cha", logo: "linkedin", label: "LinkedIn" },
-  { href: "mailto:euiseo.cha@gmail.com", logo: "mail", label: "Email" },
+  { href: "mailto:escha@zeroday0619.dev", logo: "mail", label: "Email" },
 ] as const;
 
 const PROJECTS: readonly Project[] = [
@@ -138,10 +138,10 @@ const Home = () => {
         canonical="/"
         lang={language}
         image="/images/profile.jpg"
-        imageAlt={t("Debian 행사 목걸이를 걸친 보라색 메타몽 인형", "Purple Ditto plush wearing a Debian event lanyard")}
+        imageAlt={t("Debian 로고가 있는 목걸이를 착용한 보라색 머리의 봉제 인형", "Purple-haired plush doll wearing a Debian lanyard")}
       />
 
-      <div className="page-shell">
+      <div className="page-shell profile-page">
         <section className="profile-hero" aria-labelledby="home-title">
           <div className="site-container profile-hero-grid">
             <div className="profile-hero-copy">
@@ -157,7 +157,7 @@ const Home = () => {
                 )}
               </p>
               <div className="button-row">
-                <a className="button button-primary" href="mailto:euiseo.cha@gmail.com">
+                <a className="button button-primary" href="mailto:escha@zeroday0619.dev">
                   {t("연락하기", "Get in touch")}
                 </a>
                 <a className="arrow-link arrow-link-dark" href="#projects">
@@ -174,11 +174,11 @@ const Home = () => {
             <figure className="profile-hero-visual">
               <Image
                 src="/images/profile.jpg"
-                alt={t("Debian 행사 목걸이를 걸친 보라색 메타몽 인형", "Purple Ditto plush wearing a Debian event lanyard")}
-                width={480}
-                height={480}
+                alt={t("Debian 로고가 있는 목걸이를 착용한 보라색 머리의 봉제 인형", "Purple-haired plush doll wearing a Debian lanyard")}
+                width={400}
+                height={400}
                 className="profile-image"
-                sizes="(max-width: 767px) 240px, (max-width: 1023px) 320px, 400px"
+                sizes="(max-width: 768px) clamp(128px, 78px + 15.625vw, 198px), (max-width: 1200px) 31.28vw, min(calc(34vw - 32.64px), 384px)"
                 preload
               />
               <figcaption>zeroday0619.dev</figcaption>
@@ -381,9 +381,8 @@ const Home = () => {
             </header>
 
             <div className="feature-grid">
-              {SKILL_CATEGORIES.map((category, index) => (
+              {SKILL_CATEGORIES.map((category) => (
                 <article className="feature-card" key={category.title.en}>
-                  <span className="card-index" aria-hidden="true">0{index + 1}</span>
                   <h3>{category.title[language]}</h3>
                   <ul className="feature-list">
                     {category.items.map((item) => <li key={item.en}>{item[language]}</li>)}
